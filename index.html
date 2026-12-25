@@ -14,11 +14,11 @@
 :root{color-scheme:light;--page:#f4f4f1;--ink:#15151c;--soft:#54545f;--blue:#1a35e0;--gut:max(5vw,18px);--bar:64px}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--page);-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--ink);font:400 17px/1.5 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;color:var(--ink);font:400 18px/1.55 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
 #bed{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;display:block;z-index:-1}
 #still{display:none}
 #tags{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-#tags span{position:absolute;left:0;top:0;font-size:14px;line-height:1.1;font-weight:600;white-space:nowrap;opacity:0}
+#tags span{position:absolute;left:0;top:0;font-size:15px;line-height:1.1;font-weight:600;white-space:nowrap;opacity:0;background:#f4f4f1d9;padding:3px 8px;border-radius:99px}
 #tags span.on{opacity:1;transition:opacity .35s}
 h1,h2,h3{font-family:"Funnel Display","Funnel Sans",system-ui,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h1{font-size:clamp(34px,4.4vw,60px)}h2{font-size:clamp(29px,3.6vw,46px)}h3{font-size:clamp(23px,2.3vw,31px)}
@@ -28,7 +28,7 @@ a{color:var(--blue);text-underline-offset:.2em}
 a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:9px}
 [tabindex="-1"]{outline:none}
 .small{font-size:15px;color:var(--soft)}
-.lead{font-size:19px}
+.lead{font-size:20px}
 
 .btn{font:600 16px/1.2 "Funnel Sans",system-ui,sans-serif;min-height:46px;padding:0 18px;border-radius:9px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
 .btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -36,7 +36,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 
 .skip{position:fixed;z-index:4;right:var(--gut);top:9px}
-header{position:fixed;z-index:3;inset:0 0 auto;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);background:linear-gradient(var(--page) 70%,#f4f4f100)}
+header{position:fixed;z-index:3;inset:0 0 auto;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);background:var(--page);border-bottom:1px solid #15151c14}
 header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 header>a{color:var(--ink);font-weight:600;white-space:nowrap}
 header nav{display:flex;gap:clamp(16px,2.2vw,30px)}
@@ -48,7 +48,7 @@ header nav a:hover,header nav a[aria-current]{text-decoration:underline;text-dec
 .stage{position:relative;min-height:100svh;padding:calc(var(--bar) + 26px) var(--gut) 40px;display:grid;align-items:center}
 .js:not(.no3d) .beat{min-height:126svh}.js:not(.no3d) #top{min-height:108svh}.js:not(.no3d) #earth{min-height:142svh}.js:not(.no3d) :is(#childhood,#school){min-height:118svh}
 .js:not(.no3d) .beat .stage{position:sticky;top:0}
-.text{max-width:min(493px,43vw);display:grid;gap:16px;justify-items:start}
+.text{max-width:min(540px,44vw);display:grid;gap:16px;justify-items:start}
 #top .stage{align-items:end;padding-bottom:max(30px,5svh)}
 #top .text{max-width:36rem}#top .row{margin-top:6px}
 .role{font:600 clamp(19px,1.9vw,25px)/1.25 "Funnel Display","Funnel Sans",system-ui,sans-serif}
@@ -131,7 +131,8 @@ a:hover{color:var(--ink)}
   <p class="lead">I grew up in Rajouri district, with Hindi and Urdu as my first languages.</p>
 </div></div></section>
 
-<section class="part beat" id="school" data-scene="school" aria-label="School"><div class="stage"><div class="text calm">
+<section class="part beat" id="school" data-scene="school"><div class="stage"><div class="text calm">
+  <h2>School in Rajouri</h2>
   <p class="lead">I finished school in Rajouri in 2018, in the science stream.</p>
 </div></div></section>
 
@@ -139,7 +140,7 @@ a:hover{color:var(--ink)}
   <h2>Chandigarh University</h2>
   <p>B.E. in Computer Science and Engineering, 2018 to 2022. M.E. in the same field, 2024 to 2026.</p>
   <p>As a research scholar I trained networks to read scattered laser light: which substance is this, and is something in it that should not be?</p>
-  <p class="small">The peaks follow <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6266845/">published values for rhodamine 6G</a>, a common test dye. This is a drawing, not my data.</p>
+  <p class="small">The peaks follow <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6266845/" target="_blank" rel="noopener">published values for rhodamine 6G</a>, a common test dye. This is a drawing, not my data.</p>
 </div></div></section>
 
 <section class="part beat" id="ai" data-scene="ai"><div class="stage"><div class="text calm">
@@ -188,6 +189,9 @@ a:hover{color:var(--ink)}
   <h2>Research</h2>
   <div class="group"><h4>Research Scholar, Machine Learning, Chandigarh University</h4><span class="small">August 2024 to January 2026</span></div>
   <p>Designed and trained 1D-CNN models in TensorFlow and Keras that classify surface-enhanced Raman spectra and detect contaminants.</p>
+  <div class="group"><h4>Publications</h4>
+  <p><a href="https://doi.org/10.1201/9781042003679-46" target="_blank" rel="noopener">Machine Learning-Assisted SERS for Rhodamine 6G Detection</a> <span class="small">Taylor &amp; Francis, 2026</span></p>
+  <p><a href="https://doi.org/10.1109/ACROSET70960.2026.11742433" target="_blank" rel="noopener">Deep Learning for Sugar Mixtures in Raman Spectroscopy</a> <span class="small">IEEE ACROSET, 2026</span></p></div>
   <p class="small">The ridges are the rhodamine 6G drawing again, not my data.</p>
 </div></div></section>
 
@@ -207,6 +211,7 @@ a:hover{color:var(--ink)}
     <li><h4>Checking and improving language models</h4><p>Rating answers, writing prompts, preparing training data.</p></li>
     <li><h4>Training focused models</h4><p>On signals and text.</p></li>
     <li><h4>Building the app around the model</h4><p>React in front, Django or FastAPI behind, MySQL or PostgreSQL underneath.</p></li>
+    <li><h4>Live client work</h4><p>I designed and built the <a href="https://dhillonimmigrationlawfirm.com" target="_blank" rel="noopener">Dhillon Immigration Law Firm website</a> end to end.</p></li>
   </ul>
 </div></div></section>
 
@@ -221,7 +226,7 @@ a:hover{color:var(--ink)}
   <h2>Contact</h2>
   <p class="lead">I am looking for remote work in AI/ML and full stack development.</p>
   <div class="row"><b id="addr">sameerbhatti682@gmail.com</b><button class="btn" id="copy" type="button">Copy email</button></div>
-  <div class="row"><a class="btn line" href="https://github.com/sameer494">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/sameer-ahmed-dev">LinkedIn</a>
+  <div class="row"><a class="btn line" href="https://github.com/sameer494" target="_blank" rel="noopener">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/sameer-ahmed-dev" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn line" href="cv.pdf" download>Download CV</a></div>
 </div></div></section>
 </main>

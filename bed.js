@@ -136,7 +136,7 @@ const Bed = (() => {
     for (const part of document.querySelectorAll(".part")) {
       const text = part.querySelector(".text"), stage = text.offsetParent, b = text.getBoundingClientRect();
       const y = Math.max(text.offsetTop + (part.id == "today" ? parseFloat(stage.style.top) || 0 : 0), vh * .34);   // the drawing is read with the whole box on screen
-      free[part.dataset.scene] = part.id == "top" ? [vw * .04, top, vw * .96, text.offsetTop - 12] : tall ? [vw * .03, top + 6, vw * .97, y - 12] : [b.right + 28, top + 8, vw - Math.max(16, vw * .02), vh - 18];
+      free[part.dataset.scene] = part.id == "top" ? [vw * .06, top, vw * .94, text.offsetTop - 12] : tall ? [vw * .05, top + 10, vw * .95, y - 16] : [b.right + 36, top + 16, vw - Math.max(40, vw * .05), vh - 44];
     }
     free.net = free.today; fits = {}; once();
   }

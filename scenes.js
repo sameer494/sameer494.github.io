@@ -75,7 +75,7 @@ const Scenes = tall => {
       const y = globe(x, z), up = ease(.66, .96, p); if (!y) return 0;
       const turn = max(1 - (1 - min(1, a / 5)) ** 3, ease(0, .5, p)), mid = 77 - 150 * (1 - turn) + 3 * sin(t * .5) * turn;
       const land = LAND(lon(x, z) + mid, lat(x, z));
-      return 1 + y * R * .3 + (land ? 4.6 + grain(x, z) * .5 : 0) + himalaya(x, z) * up; } },
+      return .4 + y * R * .16 + (land ? 7.5 + grain(x, z) * .5 : 0) + himalaya(x, z) * up; } },
 
     child: { at: [2, 32], pitch: 54, shift: .02, f(x, z, t) {
       const g = figure(x - 2, z - 42, 28, { child: 1, wave: waveHand(t) }); if (g) return max(0, g) && g + .5 * sin(t * 2);
@@ -127,9 +127,11 @@ const Scenes = tall => {
       if (q > 0 && !tail) return 0; if (tail || q > -2.5) return 7;
       if (stroke(x, z + 5, 9, 1, 15, 7, 2) || stroke(x, z + 5, 15, 7, 27, -8, 2)) return 9 + 1.5 * sin(t * 2);
       const d = z + 15; return d >= 0 && d < 21 && d % 6 < 2.5 && x > -28 && x < -28 + [27, 31, 22, 28][floor(d / 6)] ? 5 + sin(x * .2 - t * 2.4) : 2.6; } },
-    skills: { at: [0, 0], pitch: 56, yaw: -.18, shift: .1, f(x, z, t) {          // a prompt, waiting
-      if (stroke(x, z, -30, -16, -8, 0, 3.6) || stroke(x, z, -8, 0, -30, 16, 3.6)) return 8 + sin(z * .15 - t * 1.6);
-      return x > 2 && x < 31 && z > 12.5 && z < 19.5 ? 5 + 3.5 * sin(t * 2.2) : 0; } },
+    skills: { at: [0, 0], pitch: 56, yaw: -.18, shift: .1, f(x, z, t) {          // </> , plainly
+      if (stroke(x, z, -16, -15, -36, 0, 3.6) || stroke(x, z, -36, 0, -16, 15, 3.6)) return 8 + sin(z * .15 - t * 1.6);
+      if (stroke(x, z, 7, -17, -7, 17, 3.2)) return 8 + sin(z * .15 - t * 1.6);
+      if (stroke(x, z, 16, -15, 36, 0, 3.6) || stroke(x, z, 36, 0, 16, 15, 3.6)) return 8 + sin(z * .15 - t * 1.6);
+      return 0; } },
     contact: { at: [0, 0], pitch: 56, yaw: .12, f: (x, z, t) => word(["HELLO", "NAMASTE", "SALAM"][floor(t / 3) % 3], x, z) ? 8 + .6 * sin(x * .1 - t * 2) + grain(x, z) : 0 }
   };
 };
