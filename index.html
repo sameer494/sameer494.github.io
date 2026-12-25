@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="no3d nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sameer Ahmed, AI/ML engineer and full stack developer</title>
+<meta name="description" content="Sameer Ahmed, AI/ML engineer and full stack developer. I train neural networks, judge what language models say, and build the web apps around them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a35e0'/%3E%3Cpath d='M5 24h5c4 0 3-16 6-16s2 16 6 16h5' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.className = "js";</script>
+<style>
+@font-face{font-family:"Funnel Display";src:url(funnel-display-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Funnel Sans";src:url(funnel-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Funnel Sans";src:url(funnel-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--page:#f4f4f1;--ink:#15151c;--soft:#54545f;--blue:#1a35e0;--gut:max(5vw,18px);--bar:64px}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:400 17px/1.5 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
+#bed{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;display:block;z-index:-1}
+#still{display:none}
+#tags{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#tags span{position:absolute;left:0;top:0;font-size:14px;line-height:1.1;font-weight:600;white-space:nowrap;opacity:0}
+#tags span.on{opacity:1;transition:opacity .35s}
+h1,h2,h3{font-family:"Funnel Display","Funnel Sans",system-ui,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.4vw,60px)}h2{font-size:clamp(29px,3.6vw,46px)}h3{font-size:clamp(23px,2.3vw,31px)}
+h4{font-size:17px;font-weight:600;line-height:1.3;margin:0}
+p,ul{margin:0;padding:0}ul{list-style:none}
+a{color:var(--blue);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:9px}
+[tabindex="-1"]{outline:none}
+.small{font-size:15px;color:var(--soft)}
+.lead{font-size:19px}
+
+.btn{font:600 16px/1.2 "Funnel Sans",system-ui,sans-serif;min-height:46px;padding:0 18px;border-radius:9px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.line{background:var(--page);color:var(--blue)}.btn.line:hover{color:var(--ink);background:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+.skip{position:fixed;z-index:4;right:var(--gut);top:9px}
+header{position:fixed;z-index:3;inset:0 0 auto;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);background:linear-gradient(var(--page) 70%,#f4f4f100)}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header>a{color:var(--ink);font-weight:600;white-space:nowrap}
+header nav{display:flex;gap:clamp(16px,2.2vw,30px)}
+header nav a:hover,header nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.js header{padding-right:calc(var(--gut) + 190px)}.past header{padding-right:var(--gut)}
+.past .skip:not(:focus-visible){opacity:0;pointer-events:none}
+[data-now=top] header>a{visibility:hidden}
+
+.stage{position:relative;min-height:100svh;padding:calc(var(--bar) + 26px) var(--gut) 40px;display:grid;align-items:center}
+.js:not(.no3d) .beat{min-height:126svh}.js:not(.no3d) #top{min-height:108svh}.js:not(.no3d) #earth{min-height:142svh}.js:not(.no3d) :is(#childhood,#school){min-height:118svh}
+.js:not(.no3d) .beat .stage{position:sticky;top:0}
+.text{max-width:min(493px,43vw);display:grid;gap:16px;justify-items:start}
+#top .stage{align-items:end;padding-bottom:max(30px,5svh)}
+#top .text{max-width:36rem}#top .row{margin-top:6px}
+.role{font:600 clamp(19px,1.9vw,25px)/1.25 "Funnel Display","Funnel Sans",system-ui,sans-serif}
+.kit{font-size:16px;color:var(--soft)}
+.list{display:grid;gap:14px}.list .small{display:block}
+.group{display:grid;gap:4px}
+.spots{display:flex;flex-wrap:wrap;gap:4px 22px}
+.spot{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.js:not(.no3d) .spots{display:contents}
+.js:not(.no3d) .spot{position:fixed;opacity:0;pointer-events:none;justify-content:center;align-items:flex-start;white-space:nowrap;font-size:14px;line-height:1.2;text-underline-offset:.25em;z-index:1}
+.js:not(.no3d) .spot.on{opacity:1;pointer-events:auto;transition:opacity .35s}.js:not(.no3d) .spot:focus-visible{opacity:1}
+a:hover{color:var(--ink)}
+
+.draw{display:grid;gap:8px;width:100%}.nojs #pad{display:none}.nojs .go{display:flex;flex-wrap:wrap;gap:4px 22px}.nojs .go a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+#pad{display:block;width:100%;height:clamp(96px,16svh,140px);background:#fff;border:2px solid var(--ink);border-radius:12px;touch-action:none;cursor:crosshair}
+.go{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.go button{font:600 14px/1.1 "Funnel Sans",system-ui,sans-serif;color:var(--blue);background:none;border:0;border-radius:8px;padding:6px 0;min-height:54px;display:grid;justify-items:center;align-content:center;gap:6px;cursor:pointer}
+.go button:hover{color:var(--ink);background:#fff}
+.go svg{width:42px;height:21px;overflow:visible;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+#say{min-height:1.5em;font-weight:600}
+#addr{font:600 clamp(18px,1.9vw,23px)/1.2 "Funnel Display",system-ui,sans-serif;overflow-wrap:anywhere}
+
+@media (orientation:portrait),(max-width:700px) and (min-height:500px){
+ :root{--bar:58px}
+ header nav{display:none}.past header nav,.nojs header nav{display:flex}.past header nav a:not(.keep),.nojs header nav a:not(.keep){display:none}
+ .skip{top:6px}
+ .stage{align-items:start;padding:var(--pic,46svh) var(--gut) 24px}
+ #top .stage{align-items:end;padding:38svh var(--gut) max(20px,4svh)}
+ .text{max-width:36rem;gap:12px}
+ .part:not(.beat) .stage{min-height:0;padding:40svh var(--gut) 30px}
+ #contact .stage{min-height:100svh}
+ .lead{font-size:18px}#pad{height:92px}#tags span,.js:not(.no3d) .spot{font-size:13px}.go button{font-size:13px}
+}
+@media (max-height:499px) and (orientation:landscape){
+ :root{--bar:54px}.skip{top:4px}
+ .stage{padding:calc(var(--bar) + 4px) var(--gut) 14px}#top .stage{padding-bottom:14px}
+ h1{font-size:30px}h2{font-size:26px}.text{gap:8px}#top .row{margin-top:0}#pad{height:80px}
+}
+@media (min-width:1700px){.text{max-width:560px}}
+.no3d #bed,.no3d #tags{display:none}
+.no3d .stage.stage,.no3d :is(#top,#contact) .stage.stage{min-height:0;padding:40px var(--gut)}.no3d #top .stage.stage{padding-top:84px}
+.no3d .text{max-width:40rem}
+.no3d #still{display:block;width:100%;height:auto;margin-bottom:28px}
+@media (prefers-reduced-motion:reduce){#tags span.on,.js:not(.no3d) .spot.on{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip btn" href="#projects">Skip to my work</a>
+<canvas id="bed" aria-hidden="true"></canvas>
+<div id="tags" aria-hidden="true"></div>
+
+<header class="calm">
+  <a href="#top">Sameer Ahmed</a>
+  <nav aria-label="Sections">
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a class="keep" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="part beat" id="top" data-scene="name"><div class="stage">
+  <img id="still" loading="lazy" src="still.webp" width="1200" height="420" alt="The name Sameer standing up out of a white page, made of square pins with coloured sides">
+  <div class="text calm">
+    <h1>Sameer Ahmed</h1>
+    <p class="role">AI/ML engineer and full stack developer</p>
+    <p>I train neural networks, judge what language models say, and build the web apps around them.</p>
+    <div class="row"><a class="btn" href="#projects">See my work</a><a class="btn line" href="#earth">Start from the beginning</a></div>
+  </div>
+</div></section>
+
+<section class="part beat" id="earth" data-scene="earth"><div class="stage"><div class="text calm">
+  <h2>It starts here</h2>
+  <p class="lead">In the hills of Jammu and Kashmir, in the far north of India.</p>
+</div></div></section>
+
+<section class="part beat" id="childhood" data-scene="child"><div class="stage"><div class="text calm">
+  <h2>A small child among big mountains</h2>
+  <p class="lead">I grew up in Rajouri district, with Hindi and Urdu as my first languages.</p>
+</div></div></section>
+
+<section class="part beat" id="school" data-scene="school" aria-label="School"><div class="stage"><div class="text calm">
+  <p class="lead">I finished school in Rajouri in 2018, in the science stream.</p>
+</div></div></section>
+
+<section class="part beat" id="university" data-scene="university"><div class="stage"><div class="text calm">
+  <h2>Chandigarh University</h2>
+  <p>B.E. in Computer Science and Engineering, 2018 to 2022. M.E. in the same field, 2024 to 2026.</p>
+  <p>As a research scholar I trained networks to read scattered laser light: which substance is this, and is something in it that should not be?</p>
+  <p class="small">The peaks follow <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6266845/">published values for rhodamine 6G</a>, a common test dye. This is a drawing, not my data.</p>
+</div></div></section>
+
+<section class="part beat" id="ai" data-scene="ai"><div class="stage"><div class="text calm">
+  <h2>Then I started working on AI itself</h2>
+  <p class="lead">In 2026 I judged language model answers at Innodata and worked as a remote AI engineer for Drytis.</p>
+  <div class="spots">
+    <a class="spot" href="#code" aria-label="Code review project">Code</a>
+    <a class="spot" href="#resume" aria-label="Resume optimizer project">Resume</a>
+    <a class="spot" href="#tests" aria-label="Tests: online testing platform">Tests</a>
+  </div>
+</div></div></section>
+
+<section class="part beat" id="today" data-scene="today"><div class="stage"><div class="text calm">
+  <h2>Today, it is your turn</h2>
+  <p id="padhelp">Draw one of these shapes. A neural network will read your line and take you there.</p>
+  <div class="draw">
+    <canvas id="pad" role="img" aria-label="Drawing box. The five buttons below draw a shape for you."></canvas>
+    <div class="go" id="go"><a href="#research">Research</a><a href="#code">Code</a><a href="#resume">Resume</a><a href="#tests">Tests</a><a href="#contact">Contact</a></div>
+    <p id="say" role="status"></p>
+    <p class="small">A small 1D-CNN running in your browser, trained on made-up curves for this page.</p>
+  </div>
+</div></div></section>
+
+<div id="projects">
+<section class="part" id="code" data-scene="code"><div class="stage"><div class="text calm">
+  <h2>Projects</h2>
+  <h3>Intelligent Code Review Assistant</h3>
+  <p>Reads code in several languages, finds bugs, suggests refactors and explains what the code does. Prompts are chained so each one keeps the context of the file, and every finding has a severity rating.</p>
+  <p class="kit">Python, LangChain, React, Django, MySQL</p>
+</div></div></section>
+
+<section class="part" id="resume" data-scene="resume"><div class="stage"><div class="text calm">
+  <h3>AI-Powered Resume &amp; LinkedIn Optimizer</h3>
+  <p>Analyses a resume or LinkedIn profile, works on the keywords hiring software looks for, and rewrites it for a chosen role, showing the answer as the model writes it.</p>
+  <p class="kit">Python, OpenAI API, React, FastAPI, PostgreSQL</p>
+</div></div></section>
+
+<section class="part" id="tests" data-scene="tests"><div class="stage"><div class="text calm">
+  <h3>Online Testing Platform</h3>
+  <p>A full stack web app for online assessments with sign-in, timed quizzes and automatic results.</p>
+  <p class="kit">Django, React, MySQL</p>
+</div></div></section>
+</div>
+
+<section class="part" id="research" data-scene="research"><div class="stage"><div class="text calm">
+  <h2>Research</h2>
+  <div class="group"><h4>Research Scholar, Machine Learning, Chandigarh University</h4><span class="small">August 2024 to January 2026</span></div>
+  <p>Designed and trained 1D-CNN models in TensorFlow and Keras that classify surface-enhanced Raman spectra and detect contaminants.</p>
+  <p class="small">The ridges are the rhodamine 6G drawing again, not my data.</p>
+</div></div></section>
+
+<section class="part" id="experience" data-scene="experience"><div class="stage"><div class="text calm">
+  <h2>Experience</h2>
+  <div class="list">
+    <div class="group"><h4>AI Computer Science Engineer, Drytis Inc.</h4><span class="small">Remote contractor, February to September 2026</span><p>Prompt engineering, full stack debugging and LLM-assisted coding for global clients.</p></div>
+    <div class="group"><h4>Analyst, AI/LLM Practice, Innodata India, Noida</h4><span class="small">February to July 2026</span><p>Evaluated LLM outputs for quality, accuracy and alignment, designed prompt strategies, and worked on annotation for fine-tuning data.</p></div>
+    <p>Both jobs are finished. I am free now.</p>
+    <div class="group"><h4>M.E. and B.E. in Computer Science and Engineering, Chandigarh University</h4><span class="small">2024 to 2026 and 2018 to 2022</span></div>
+  </div>
+</div></div></section>
+
+<section class="part" id="help" data-scene="help"><div class="stage"><div class="text calm">
+  <h2>What I can help with</h2>
+  <ul class="list">
+    <li><h4>Checking and improving language models</h4><p>Rating answers, writing prompts, preparing training data.</p></li>
+    <li><h4>Training focused models</h4><p>On signals and text.</p></li>
+    <li><h4>Building the app around the model</h4><p>React in front, Django or FastAPI behind, MySQL or PostgreSQL underneath.</p></li>
+  </ul>
+</div></div></section>
+
+<section class="part" id="skills" data-scene="skills"><div class="stage"><div class="text calm">
+  <h2>Skills</h2>
+  <p>Python, Java, JavaScript, React, Django, FastAPI, Node.js, REST APIs, MySQL, PostgreSQL, TensorFlow, Keras, LangChain, prompt engineering, NumPy, Matplotlib, Jupyter, Git.</p>
+  <div class="group"><h4>Certificates</h4><p>Machine Learning with Python (IBM, Coursera), Java Programming (NPTEL), Python Full Stack Web Development.</p></div>
+  <div class="group"><h4>Languages</h4><p>Hindi and Urdu (native), English (fluent).</p></div>
+</div></div></section>
+
+<section class="part" id="contact" data-scene="contact"><div class="stage"><div class="text calm">
+  <h2>Contact</h2>
+  <p class="lead">I am looking for remote work in AI/ML and full stack development.</p>
+  <div class="row"><b id="addr">sameerbhatti682@gmail.com</b><button class="btn" id="copy" type="button">Copy email</button></div>
+  <div class="row"><a class="btn line" href="https://github.com/sameer494">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/sameer-ahmed-79478b16a">LinkedIn</a>
+    <!-- Put cv.pdf in this folder, then delete this line and the line with the arrow below to show the button.
+    <a class="btn line" href="cv.pdf" download>Download CV</a>
+    --></div>
+</div></div></section>
+</main>
+
+<script src="data.js"></script>
+<script src="journey-shapes.js"></script>
+<script src="scenes.js"></script>
+<script src="net.js"></script>
+<script src="bed.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
